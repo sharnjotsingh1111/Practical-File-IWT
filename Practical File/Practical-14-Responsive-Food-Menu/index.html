@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Food Menu</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #fffaf2; color: #34251b; }
+    header { text-align: center; padding: 25px; background: #7b321e; color: white; }
+    .menu { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch;
+      gap: 20px; padding: 25px; }
+    .item { flex: 1 1 220px; max-width: 280px; padding: 18px; background: white;
+      border: 1px solid #ead8c8; border-radius: 12px; text-align: center; }
+    .food-icon { font-size: 52px; }
+    .price { color: #a33d1c; font-weight: bold; }
+    @media (max-width: 600px) {
+      header { padding: 18px 10px; }
+      .menu { padding: 14px; gap: 12px; }
+      .item { flex-basis: 100%; max-width: none; }
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <header><h1>Campus Café Menu</h1><p>Fresh food for every break</p></header>
+  <main class="menu">
+    <article class="item"><div class="food-icon" aria-hidden="true">🍕</div><h2>Margherita Pizza</h2><p>Cheese, tomato and basil</p><p class="price">₹180</p></article>
+    <article class="item"><div class="food-icon" aria-hidden="true">🥪</div><h2>Veg Sandwich</h2><p>Fresh vegetables and chutney</p><p class="price">₹90</p></article>
+    <article class="item"><div class="food-icon" aria-hidden="true">🍝</div><h2>White Sauce Pasta</h2><p>Creamy pasta with herbs</p><p class="price">₹150</p></article>
+    <article class="item"><div class="food-icon" aria-hidden="true">☕</div><h2>Café Latte</h2><p>Espresso with steamed milk</p><p class="price">₹110</p></article>
+  </main>
+</body>
+</html>

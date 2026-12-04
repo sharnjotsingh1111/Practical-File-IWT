@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Student Profile - Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #333; margin: 20px; } /* inherited by children */
+    h1 { color: #003366; }                            /* element selector */
+    .skill { color: green; }                          /* class selector */
+    #name { font-size: 24px; font-weight: bold; }     /* ID selector */
+    a[target="_blank"] { color: purple; }             /* attribute selector */
+    ul li.skill { background: #e8f5e9; }              /* combined selector */
+    p.skill { border-left: 4px solid green; padding-left: 8px; }
+    /* Specificity demo */
+    p { color: blue; }                                /* specificity 0,0,1 */
+    .demo { color: orange; }                          /* specificity 0,1,0 */
+    #demo1 { color: red; }                            /* specificity 1,0,0 (wins) */
+    .card { border: 2px solid #003366; padding: 12px; width: 420px; }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <div class="card">
+    <p id="name">Aaradhya Gupta</p>
+    <p>Branch: B.E. (CSE), Chitkara University</p>
+    <p class="skill">Skill: HTML5</p>
+    <ul>
+      <li class="skill">CSS3</li>
+      <li>C Programming</li>
+    </ul>
+    <p>Portfolio: <a href="https://example.com" target="_blank">example.com</a></p>
+  </div>
+  <h2>Specificity</h2>
+  <p>Plain paragraph (element selector: blue)</p>
+  <p class="demo">Class overrides element (orange)</p>
+  <p class="demo" id="demo1">ID overrides class and element (red)</p>
+  <h2>Inheritance</h2>
+  <div style="color: teal; font-style: italic;">
+    Parent text
+    <p>Child paragraph inherits italic font style from the parent (its colour is overridden by the p rule).</p>
+  </div>
+</body>
+</html>

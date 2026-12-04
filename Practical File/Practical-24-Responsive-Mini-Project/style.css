@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #1d2939; background: #f7f9fc; }
+.site-header { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 18px 6%; background: #183153; color: white; }
+.brand { color: white; font-size: 1.25rem; font-weight: bold; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a { color: white; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.hero { display: flex; align-items: center; gap: 35px; padding: 60px 6%; background: #eaf1fa; }
+.hero > div, .hero img { flex: 1; min-width: 0; }
+.hero img { width: 100%; max-width: 520px; height: auto; }
+h1 { font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.1; }
+.eyebrow { color: #a33d1c; font-weight: bold; letter-spacing: 2px; }
+.cta, button { display: inline-block; border: 0; padding: 11px 18px; background: #a33d1c; color: white; border-radius: 6px; text-decoration: none; cursor: pointer; }
+.section { padding: 35px 6%; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.card { padding: 20px; background: white; border: 1px solid #dce3ec; border-radius: 10px; }
+form { max-width: 560px; display: grid; gap: 8px; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid #aab5c3; border-radius: 5px; font: inherit; }
+input:focus, textarea:focus, a:focus, button:focus { outline: 3px solid #e5a000; outline-offset: 2px; }
+footer { padding: 18px; text-align: center; background: #183153; color: white; }
+@media (max-width: 700px) {
+  .site-header { align-items: flex-start; flex-direction: column; }
+  .hero { flex-direction: column; align-items: stretch; padding: 35px 6%; }
+  .grid { grid-template-columns: 1fr; }
+}

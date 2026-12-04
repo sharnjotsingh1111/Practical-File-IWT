@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Transforms, Transitions and Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 25px; }
+    .demo { display: inline-block; margin: 20px; padding: 25px; color: white; background: #24558a; border-radius: 8px; }
+    .transform:hover { transform: rotate(8deg) scale(1.08); }
+    .transition { background: #28734b; transition: transform .4s ease, background .4s ease; }
+    .transition:hover { transform: translateY(-12px); background: #183153; }
+    .animated { animation: float 2s ease-in-out infinite alternate; }
+    @keyframes float { from { transform: translateY(0); } to { transform: translateY(-18px); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>CSS Visual Effects</h1>
+  <p>Move the pointer over the first two boxes to see their effects.</p>
+  <div class="demo transform">Transform: rotate + scale</div>
+  <div class="demo transition">Transition: hover effect</div>
+  <div class="demo animated">Keyframe animation</div>
+</body>
+</html>

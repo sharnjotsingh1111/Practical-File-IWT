@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,sans-serif;background:#f3f5f9;color:#222}
+    header{background:#8b0000;color:#fff;padding:14px 24px}
+    nav{background:#222;display:flex}
+    nav a{color:#fff;padding:12px 20px;text-decoration:none}
+    nav a:hover,nav a.active{background:#8b0000}
+    main{max-width:900px;margin:20px auto;padding:0 16px}
+    .card{background:#fff;border-radius:8px;padding:18px;margin-bottom:16px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+    .btn{background:#8b0000;color:#fff;border:none;padding:10px 18px;border-radius:5px;cursor:pointer}
+    .btn:hover{background:#a50000}
+    label{display:block;margin:10px 0 4px;font-weight:bold}
+    input{width:100%;padding:9px;border:1px solid #bbb;border-radius:4px}
+    .msg{display:none;margin-top:12px;padding:10px;border-radius:4px}
+    .success{background:#dff5e1;color:#155724}
+    .error{background:#fde2e2;color:#8b0000}
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <header><h1>Chitkara Student Portal</h1></header>
+  <nav>
+    <a class="active" href="#dashboard">Dashboard</a>
+    <a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#logout">Logout</a>
+  </nav>
+  <main>
+    <section class="card" id="dashboard">
+      <h2>Welcome, Student</h2>
+      <p>Attendance: 88% &nbsp;|&nbsp; Pending Assignments: 2</p>
+      <button class="btn" type="button">View Timetable</button>
+    </section>
+    <section class="card" id="feedback">
+      <h2>Submit Feedback</h2>
+      <form id="fbForm">
+        <label for="fname">Name</label>
+        <input id="fname" type="text" placeholder="Your name">
+        <label for="fmsg">Feedback</label>
+        <input id="fmsg" type="text" placeholder="Write your feedback">
+        <p><button class="btn" type="submit">Send</button></p>
+        <div id="msg" class="msg" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <script>
+    document.getElementById("fbForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("fname").value.trim();
+      var text = document.getElementById("fmsg").value.trim();
+      var box = document.getElementById("msg");
+      box.style.display = "block";
+      if (name === "" || text === "") {
+        box.className = "msg error";
+        box.textContent = "Please fill in all the fields.";
+      } else {
+        box.className = "msg success";
+        box.textContent = "Thank you, " + name + "! Your feedback was submitted.";
+      }
+    });
+  </script>
+</body>
+</html>

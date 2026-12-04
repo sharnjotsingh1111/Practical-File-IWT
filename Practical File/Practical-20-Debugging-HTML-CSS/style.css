@@ -1,0 +1,9 @@
+/* Corrected stylesheet: valid selectors, braces and property values. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #222; }
+header, footer { padding: 18px; text-align: center; background: #183153; color: white; }
+nav { display: flex; flex-wrap: wrap; gap: 18px; padding: 12px 20px; background: #e8eef5; }
+nav a { color: #183153; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { width: min(900px, 92%); margin: 24px auto; }
+section { padding: 16px; margin-bottom: 16px; background: #f5f7fa; border-radius: 8px; }

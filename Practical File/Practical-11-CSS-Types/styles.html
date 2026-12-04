@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>CSS Types Demo</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Internal CSS -->
+  <style>
+    h2 { color: #1565c0; font-family: Georgia, serif; }
+    .note { background-color: rgb(255, 243, 205); padding: 10px; }
+    #special { color: hsl(340, 80%, 40%); font-size: 1.3em; }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Types of CSS</h1>
+  <p style="color: green; font-size: 18px;">1. This paragraph uses INLINE CSS.</p>
+  <h2>2. Internal CSS Heading</h2>
+  <p class="note">This paragraph is styled by an internal class selector.</p>
+  <p id="special">3. This line is styled by an ID selector.</p>
+  <p class="external">4. This paragraph is styled by the EXTERNAL style.css file.</p>
+  <p>Units: <span style="font-size:20px">20px</span>,
+     <span style="font-size:1.5em">1.5em</span>,
+     <span style="font-size:150%">150%</span>,
+     <span style="width:10vw">10vw</span></p>
+</body>
+</html>

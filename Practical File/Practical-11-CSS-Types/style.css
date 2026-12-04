@@ -1,0 +1,22 @@
+/* External stylesheet — Practical 11: CSS types */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f4f7ff, #eef3f8);
+  margin: 20px;
+  line-height: 1.7;
+  color: #24324b;
+}
+h1 {
+  color: #243f86;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.external {
+  color: #5b2c91;
+  font-weight: bold;
+  font-style: italic;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}

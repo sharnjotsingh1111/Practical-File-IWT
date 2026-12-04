@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; font-size: 1rem; background: #f4f6f8; }
+    header { min-height: 18vh; padding: 3vh 5vw; color: white; background: #152b4a; }
+    header h1 { font-size: clamp(1.8rem, 4vw, 3rem); margin: 0; }
+    nav { padding: 1rem 5vw; background: #e0e8f2; }
+    nav a { margin-right: 1.2rem; color: #152b4a; }
+    .layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 2vw; padding: 3vh 5vw; }
+    article, aside { background: white; padding: 1.5rem; border-radius: 8px; }
+    article { margin-bottom: 1rem; }
+    @media (max-width: 700px) {
+      .layout { grid-template-columns: 1fr; padding: 3vh 4vw; }
+      nav a { display: inline-block; margin: .35rem .8rem .35rem 0; }
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <header><h1>Daily Campus News</h1><p>News, ideas and updates from campus</p></header>
+  <nav aria-label="Main navigation"><a href="#latest">Latest</a><a href="#technology">Technology</a><a href="#campus">Campus</a></nav>
+  <main class="layout">
+    <section id="latest">
+      <article><h2 id="technology">Students Explore New Technologies</h2><p>Student teams are learning modern web tools and building useful projects.</p></article>
+      <article><h2 id="campus">Annual Campus Innovation Day</h2><p>The event will feature demonstrations, presentations and student activities.</p></article>
+    </section>
+    <aside><h2>Quick Updates</h2><ul><li>Library hours updated</li><li>Registration is open</li><li>New coding workshop announced</li></ul></aside>
+  </main>
+</body>
+</html>

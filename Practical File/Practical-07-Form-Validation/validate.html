@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Registration with Validation</title>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Student Registration (Validated)</h1>
+  <form action="#" method="post">
+    <p>
+      <label for="name">Name (letters only, min 3):</label><br>
+      <input type="text" id="name" name="name" required minlength="3" maxlength="30"
+             pattern="[A-Za-z ]+" title="Only letters and spaces">
+    </p>
+    <p>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+    <p>
+      <label for="phone">Mobile (10 digits):</label><br>
+      <input type="text" id="phone" name="phone" required pattern="[0-9]{10}"
+             maxlength="10" title="Enter exactly 10 digits">
+    </p>
+    <p>
+      <label for="age">Age (17 to 30):</label><br>
+      <input type="number" id="age" name="age" min="17" max="30" required>
+    </p>
+    <p>
+      <label for="pass">Password (min 8 characters):</label><br>
+      <input type="password" id="pass" name="pass" required minlength="8">
+    </p>
+    <p><button type="submit">Submit</button></p>
+  </form>
+</body>
+</html>

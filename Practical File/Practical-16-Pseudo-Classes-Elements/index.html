@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Pseudo Classes and Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; line-height: 1.6; }
+    a:hover { color: #c0392b; }
+    a:visited { color: #7040a0; }
+    input:focus { outline: 3px solid #f0a000; }
+    li:first-child { font-weight: bold; }
+    li:nth-child(even) { background: #eef3fa; }
+    .notice::before { content: "Note: "; color: #a33d1c; font-weight: bold; }
+    .quote::after { content: " — End of quote"; color: #666; font-style: italic; }
+    p::first-letter { font-size: 1.8em; font-weight: bold; color: #183153; }
+    ::selection { background: #ffe08a; color: #222; }
+  </style>
+  <link rel="stylesheet" href="../assets/presentation.css">
+</head>
+<body>
+  <h1>Pseudo-Classes and Pseudo-Elements</h1>
+  <p><a href="https://developer.mozilla.org/" target="_blank">Hover over or visit this link</a></p>
+  <label for="search">Click inside this input:</label>
+  <input id="search" type="text" placeholder="Focus state example">
+  <h2>List Styling</h2>
+  <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
+  <p class="notice">This text is preceded by generated content using ::before.</p>
+  <p class="quote">CSS makes webpages easier to style.</p>
+</body>
+</html>
