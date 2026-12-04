@@ -1,1 +1,52 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Loading Animation</title><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#182848,#4b6cb7);display:grid;place-items:center;font-family:Arial;color:white}.stage{text-align:center}.loader{width:112px;height:112px;border:10px solid rgba(255,255,255,.2);border-top-color:#ffd166;border-right-color:#4ee0c1;border-radius:50%;animation:spin 1s linear infinite;margin:auto}@keyframes spin{to{transform:rotate(360deg)}}p{letter-spacing:2px;text-transform:uppercase;font-size:.8rem;margin-top:24px}</style></head><body><div class="stage"><div class="loader"></div><p>Preparing your experience</p></div></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Loading Animation</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #182848, #4b6cb7);
+        display: grid;
+        place-items: center;
+        font-family: Arial;
+        color: white;
+      }
+      .stage {
+        text-align: center;
+      }
+      .loader {
+        width: 112px;
+        height: 112px;
+        border: 10px solid rgba(255, 255, 255, 0.2);
+        border-top-color: #ffd166;
+        border-right-color: #4ee0c1;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: auto;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      p {
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        margin-top: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <div class="loader"></div>
+      <p>Preparing your experience</p>
+    </div>
+  </body>
+</html>

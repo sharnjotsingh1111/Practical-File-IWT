@@ -1,1 +1,54 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSS Transition Showcase</title><style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#eef2ff;font-family:Arial}.panel{text-align:center;background:white;padding:48px;border-radius:24px;box-shadow:0 15px 40px #18284818;max-width:520px;width:90%}.demo{display:inline-block;background:#5b54c7;color:white;padding:18px 28px;border-radius:12px;font-weight:bold;transition:transform .35s ease,background-color .35s ease,box-shadow .35s ease}.demo:hover{background:#159b91;transform:translateY(-8px) scale(1.05);box-shadow:0 12px 22px #159b9140}</style></head><body><main class="panel"><h1>Small interaction, big impact</h1><p>Move your pointer over the button to see CSS transitions in action.</p><div class="demo">Hover over me</div></main></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CSS Transition Showcase</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #eef2ff;
+        font-family: Arial;
+      }
+      .panel {
+        text-align: center;
+        background: white;
+        padding: 48px;
+        border-radius: 24px;
+        box-shadow: 0 15px 40px #18284818;
+        max-width: 520px;
+        width: 90%;
+      }
+      .demo {
+        display: inline-block;
+        background: #5b54c7;
+        color: white;
+        padding: 18px 28px;
+        border-radius: 12px;
+        font-weight: bold;
+        transition:
+          transform 0.35s ease,
+          background-color 0.35s ease,
+          box-shadow 0.35s ease;
+      }
+      .demo:hover {
+        background: #159b91;
+        transform: translateY(-8px) scale(1.05);
+        box-shadow: 0 12px 22px #159b9140;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="panel">
+      <h1>Small interaction, big impact</h1>
+      <p>Move your pointer over the button to see CSS transitions in action.</p>
+      <div class="demo">Hover over me</div>
+    </main>
+  </body>
+</html>
