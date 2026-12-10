@@ -1,0 +1,12 @@
+const watches=[
+ ['SPB121','The Alpinist','Prospex · Land','Gilt numerals and cathedral hands catch the light against a deep green dial. The inner compass ring traces its edge.','6R35',70,'#103d30','#489873','prospex','us-en',['Dial','Profile','Caseback']],
+ ['SRPB43','Cocktail Time','Presage · Cocktail Time','Fine rays travel across an ice-blue dial, gathering light between the sharply faceted hour markers.','4R35',41,'#194964','#60aabd','presage','us-en',['Dial','Profile','Caseback']],
+ ['SRPE41','Negroni','Presage · Cocktail Time','A ruby-red dial darkens toward the rim. Raised numerals sit above a finely textured surface.','4R35',41,'#641c32','#c65860','presage','us-en',['Dial']],
+ ['SPB381','Diver’s GMT','Prospex · Sea','A gold GMT hand crosses a green dial framed by a matching dive bezel and a broad steel bracelet.','6R54',72,'#06444b','#2c9993','prospex','us-en',['Dial','Three-quarter']],
+ ['SPB171','Arita Porcelain','Presage · Craftsmanship','Deep-blue hands sweep across white Arita porcelain. Two inset displays give the dial its distinctive asymmetry.','6R27',45,'#414775','#878fb6','presage','in-en',['Dial']],
+ ['SRPB46','Old Fashioned','Presage · Cocktail Time','A warm copper dial radiates from the pinion into a dark brown rim, framed by a rose-gold-tone case.','4R35',41,'#6f3827','#ca825e','presage','us-en',['Dial','Profile','Caseback']],
+ ['SPB169','Sharp Edged','Presage · Sharp Edged Series','An evergreen hemp-leaf motif catches the light in tiny facets, echoed by the angular steel case.','6R35',70,'#255440','#75a35e','presage','in-en',['Dial']],
+ ['SPB143','1965 Diver','Prospex · Heritage Diver','A charcoal dial, luminous rectangular markers and a broad timing bezel recall the profile of Seiko’s early diver.','6R35',70,'#354957','#819ba2','prospex','us-en',['Dial','Profile','Caseback']],
+ ['SPB465','Classic Series','Presage · Classic Series','A softly curved, grey-green dial meets slender hands and a bracelet made of closely spaced, rounded links.','6R55',72,'#5b5842','#b3a484','presage','in-en',['Dial','Three-quarter','Detail']],
+ ['SRQ047','Speedtimer','Prospex · Mechanical Chronograph','Three dark counters and a tachymeter scale give this mechanical chronograph its unmistakable instrument dial.','8R48',45,'#3d395c','#9b809b','prospex','in-en',['Dial']]
+].map(([ref,name,family,story,caliber,reserve,base,glow,line,region,angles])=>({ref,name,family,story,caliber,reserve,base,glow,line,region,angles}));
