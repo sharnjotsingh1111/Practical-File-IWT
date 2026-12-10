@@ -1,0 +1,162 @@
+/* 1. General styles and smooth scrolling */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+}
+body {
+    font-family: Arial, sans-serif;
+    color: #24362e;
+    background-color: #fffdfa;
+}
+h1, h2, h3 {
+    font-weight: bold;
+}
+.eyebrow {
+    color: #64775e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+/* 2. Navigation */
+.navbar, footer {
+    background-color: #233c31;
+}
+.navbar-brand {
+    font-size: 28px;
+}
+.navbar-brand span {
+    color: #e6bd84;
+}
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.nav-links a:hover {
+    color: #e6bd84;
+}
+/* 3. Hero and buttons */
+.hero {
+    background-color: #f0e9dd;
+}
+.hero h1 {
+    font-size: 62px;
+    line-height: 1.08;
+    margin-bottom: 20px;
+}
+.hero h1 span {
+    color: #52745e;
+}
+.hero-text {
+    max-width: 420px;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+.btn-dark {
+    background-color: #294c3b;
+    border-color: #294c3b;
+}
+.btn-dark:hover {
+    background-color: #193426;
+}
+.benefits {
+    background-color: #dce5d8;
+    font-size: 14px;
+}
+/* 4. Product cards: a simple hover animation */
+.card {
+    border: 1px solid #e4ded4;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px #0002 !important;
+}
+.card-img-top {
+    height: 235px;
+    object-fit: cover;
+}
+.card-body {
+    padding: 20px;
+}
+.price {
+    color: #287047;
+    font-size: 22px;
+    font-weight: bold;
+}
+.price del {
+    color: #747474;
+    font-size: 15px;
+    font-weight: normal;
+    margin-left: 6px;
+}
+/* 5. Banner and about */
+.offer {
+    background: linear-gradient(110deg, #233c31, #52745e);
+    color: white;
+}
+.offer .eyebrow {
+    color: #f2d4a6;
+}
+.info-box, .size-section, .contact-section {
+    background-color: #f0e9dd;
+}
+.info-box li, #about li {
+    margin-bottom: 8px;
+}
+/* 6. FAQs and form */
+.faq, .contact-form {
+    max-width: 700px;
+}
+details {
+    background-color: white;
+    border: 1px solid #ded9d1;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+details p {
+    margin: 12px 0 0;
+    color: #555;
+}
+/* Show a confirmation only when the form links to it. */
+#demo-done {
+    display: none;
+}
+#demo-done:target {
+    display: block;
+}
+/* 7. Media query: adjust the website on small screens */
+@media (max-width: 767px) {
+    html {
+        scroll-padding-top: 125px;
+    }
+    .hero h1 {
+        font-size: 42px;
+    }
+    .hero .btn {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+    .card-img-top {
+        height: 250px;
+    }
+}
+/* Respect users who prefer less animation. */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .card, .nav-links a {
+        transition: none;
+    }
+}

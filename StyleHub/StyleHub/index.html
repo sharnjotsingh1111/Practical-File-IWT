@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub | Clothing Store</title>
+    <!-- Bootstrap CSS is saved locally, so the website works offline. -->
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+
+    <!-- 1. Navbar: links, sticky position and Bootstrap flex utilities -->
+    <nav class="navbar navbar-dark sticky-top" aria-label="Main navigation">
+        <div class="container d-flex flex-wrap justify-content-between">
+            <a class="navbar-brand fw-bold" href="#home">StyleHub<span>.</span></a>
+            <div class="nav-links d-flex flex-wrap gap-3">
+                <a href="#home">Home</a>
+                <a href="#products">Collection</a>
+                <a href="#sizes">Size Guide</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Header: headings, paragraph, image, links and grid -->
+    <header class="hero py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <p class="eyebrow">THE EVERYDAY COLLECTION</p>
+                    <h1>Dress better.<br><span>Feel better.</span></h1>
+                    <p class="hero-text">Discover simple, stylish and affordable fashion. Find your new favourites, made for everyday life.</p>
+                    <a href="#products" class="btn btn-dark btn-lg me-2">Explore collection</a>
+                    <a href="#about" class="btn btn-outline-dark btn-lg">About us</a>
+                </div>
+                <div class="col-md-6">
+                    <img src="images/collection.svg" class="img-fluid rounded-4" alt="Three casual garments on a wooden clothing rack">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Main content: semantic sections -->
+    <main>
+        <section class="benefits py-3" aria-label="Store benefits">
+            <div class="container">
+                <div class="row text-center g-3">
+                    <div class="col-12 col-md-4"><strong>01 / Comfortable fabrics</strong></div>
+                    <div class="col-12 col-md-4"><strong>02 / Affordable prices</strong></div>
+                    <div class="col-12 col-md-4"><strong>03 / Everyday style</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Product cards: Bootstrap grid, cards, badges and buttons -->
+        <section id="products" class="container py-5">
+            <p class="eyebrow text-center">SHOP THE LOOK</p>
+            <h2 class="text-center">Our Collection</h2>
+            <p class="text-center text-secondary mb-4">Six essentials for your everyday wardrobe.</p>
+            <div class="row g-4">
+                <!-- Product 1 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/tshirt.svg" class="card-img-top" alt="Illustration of classic t-shirt">
+                        <div class="card-body">
+                            <span class="badge text-bg-light">Everyday</span>
+                            <h3 class="h5 mt-2">Classic T-Shirt</h3>
+                            <p class="text-secondary">Comfortable cotton for daily wear.</p>
+                            <p class="price">₹499 <del>₹600</del></p>
+                            <a href="#contact" class="btn btn-outline-dark w-100">Enquire now</a>
+                        </div>
+                    </article>
+                </div>
+                <!-- Product 2 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/jeans.svg" class="card-img-top" alt="Illustration of denim jeans">
+                        <div class="card-body">
+                            <span class="badge text-bg-light">Best seller</span>
+                            <h3 class="h5 mt-2">Denim Jeans</h3>
+                            <p class="text-secondary">A classic fit for every occasion.</p>
+                            <p class="price">₹999 <del>₹1199</del></p>
+                            <a href="#contact" class="btn btn-outline-dark w-100">Enquire now</a>
+                        </div>
+                    </article>
+                </div>
+                <!-- Product 3 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/hoodie.svg" class="card-img-top" alt="Illustration of casual hoodie">
+                        <div class="card-body">
+                            <span class="badge text-bg-light">Popular</span>
+                            <h3 class="h5 mt-2">Casual Hoodie</h3>
+                            <p class="text-secondary">Soft, warm and easy to style.</p>
+                            <p class="price">₹799 <del>₹999</del></p>
+                            <a href="#contact" class="btn btn-outline-dark w-100">Enquire now</a>
+                        </div>
+                    </article>
+                </div>
+                <!-- Product 4 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/shirt.svg" class="card-img-top" alt="Illustration of linen shirt">
+                        <div class="card-body">
+                            <span class="badge text-bg-light">New</span>
+                            <h3 class="h5 mt-2">Linen Shirt</h3>
+                            <p class="text-secondary">A light, relaxed fit for summer.</p>
+                            <p class="price">₹899 <del>₹1099</del></p>
+                            <a href="#contact" class="btn btn-outline-dark w-100">Enquire now</a>
+                        </div>
+                    </article>
+                </div>
+                <!-- Product 5 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/jacket.svg" class="card-img-top" alt="Illustration of everyday jacket">
+                        <div class="card-body">
+                            <span class="badge text-bg-light">New</span>
+                            <h3 class="h5 mt-2">Everyday Jacket</h3>
+                            <p class="text-secondary">A smart layer for cooler days.</p>
+                            <p class="price">₹1499 <del>₹1799</del></p>
+                            <a href="#contact" class="btn btn-outline-dark w-100">Enquire now</a>
+                        </div>
+                    </article>
+                </div>
+                <!-- Product 6 -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <article class="card h-100 shadow-sm">
+                        <img src="images/sneakers.svg" class="card-img-top" alt="Illustration of classic sneakers">
+                        <div class="card-body">
+                            <span class="badge text-bg-light">Everyday</span>
+                            <h3 class="h5 mt-2">Classic Sneakers</h3>
+                            <p class="text-secondary">Easy to pair with any casual outfit.</p>
+                            <p class="price">₹1299 <del>₹1599</del></p>
+                            <a href="#contact" class="btn btn-outline-dark w-100">Enquire now</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Offer banner: background, spacing and button -->
+        <section class="offer py-5 text-center">
+            <div class="container">
+                <p class="eyebrow">STYLE MORE. SPEND LESS.</p>
+                <h2>Good style doesn't need a big budget.</h2>
+                <p>Explore our sample collection, starting at just ₹499.</p>
+                <a href="#products" class="btn btn-light">View collection</a>
+            </div>
+        </section>
+
+        <!-- 6. About: semantic tags, unordered list and ordered list -->
+        <section id="about" class="container py-5">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                    <p class="eyebrow">GET TO KNOW US</p>
+                    <h2>About StyleHub</h2>
+                    <p>StyleHub is a sample clothing store created to demonstrate a simple, responsive shopping website.</p>
+                    <h3 class="h5">Why choose us?</h3>
+                    <ul>
+                        <li>Quality clothing for everyday use</li>
+                        <li>Affordable and transparent prices</li>
+                        <li>Simple and modern designs</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <div class="info-box p-4 rounded-3">
+                        <h3 class="h5">How to enquire</h3>
+                        <ol class="mb-0">
+                            <li>Explore the collection.</li>
+                            <li>Check your size using our size guide.</li>
+                            <li>Fill out the demo enquiry form.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Size guide: HTML table and Bootstrap table classes -->
+        <section id="sizes" class="size-section py-5">
+            <div class="container">
+                <p class="eyebrow text-center">FIND YOUR FIT</p>
+                <h2 class="text-center">Size Guide</h2>
+                <p class="text-secondary text-center">Sample garment measurements in inches.</p>
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered text-center align-middle mb-0">
+                        <caption>Illustrative measurements for tops only.</caption>
+                        <thead class="table-dark">
+                            <tr><th scope="col">Size</th><th scope="col">Chest</th><th scope="col">Waist</th><th scope="col">Length</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">S</th><td>36</td><td>30</td><td>26</td></tr>
+                            <tr><th scope="row">M</th><td>38</td><td>32</td><td>27</td></tr>
+                            <tr><th scope="row">L</th><td>40</td><td>34</td><td>28</td></tr>
+                            <tr><th scope="row">XL</th><td>42</td><td>36</td><td>29</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. FAQs: native HTML details and summary (no JavaScript) -->
+        <section class="container py-5" id="faq">
+            <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+            <div class="faq mx-auto">
+                <details><summary>Can I place an order on this website?</summary><p>No. StyleHub is a classroom demonstration website.</p></details>
+                <details><summary>How can I find my size?</summary><p>Check the sample size guide above.</p></details>
+                <details><summary>Do I need internet to open this website?</summary><p>No. The images and Bootstrap stylesheet are included locally.</p></details>
+            </div>
+        </section>
+
+        <!-- 9. Contact form: input, select, radio, textarea and checkbox -->
+        <section id="contact" class="contact-section py-5">
+            <div class="container">
+                <p class="eyebrow text-center">SAY HELLO</p>
+                <h2 class="text-center">Contact Us</h2>
+                <p class="text-secondary text-center">Try the form to see how HTML validation works.</p>
+                <!-- No name attributes on personal inputs: no personal data is submitted. -->
+                <form class="contact-form mx-auto bg-white p-4 rounded-3 shadow-sm" action="#demo-done" method="get">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Your name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="Your email" required>
+                        </div>
+                        <div class="col-12">
+                            <label for="product" class="form-label">Select a product</label>
+                            <select id="product" class="form-select" required>
+                                <option value="">Choose a product</option>
+                                <option>Classic T-Shirt</option><option>Denim Jeans</option>
+                                <option>Casual Hoodie</option><option>Linen Shirt</option>
+                                <option>Everyday Jacket</option><option>Classic Sneakers</option>
+                            </select>
+                        </div>
+                        <fieldset class="col-12">
+                            <legend class="form-label fs-6">Enquiry type</legend>
+                            <div class="form-check form-check-inline">
+                                <input type="radio" class="form-check-input" name="type" value="size" id="size" checked>
+                                <label for="size" class="form-check-label">Size</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input type="radio" class="form-check-input" name="type" value="product" id="other">
+                                <label for="other" class="form-check-label">Product</label>
+                            </div>
+                        </fieldset>
+                        <div class="col-12">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" class="form-control" rows="3" placeholder="Write your message" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input type="checkbox" id="agree" class="form-check-input" required>
+                                <label for="agree" class="form-check-label">I understand this is a demo form.</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-dark w-100">Submit demo enquiry</button>
+                            <p class="small text-secondary mt-2 mb-0">No message is sent or stored by this website.</p>
+                            <p id="demo-done" class="alert alert-success mt-3 mb-0">Demo completed! No message was sent.</p>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 10. Footer: links and back-to-top scrolling -->
+    <footer class="py-4 text-white">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+            <div><strong>StyleHub.</strong><p class="small mb-0">Website by Aaradhya Gupta & Sharnjot Singh | Classroom project</p></div>
+            <a href="#home" class="btn btn-outline-light btn-sm">Back to top ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
